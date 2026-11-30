@@ -1,6 +1,6 @@
 # Hey, I'm Phill
 
-I build the systems other systems run on. For years that was web infrastructure. Senior engineer, web to AI. I build the systems businesses run on, whatever they're made of.
+Senior engineer, web to AI. I build the systems businesses run on, whatever they're made of.
 
 **Founder** of [Clapham Digital](https://claphamdigital.com) — my studio: web, software, and AI, end to end.
 
